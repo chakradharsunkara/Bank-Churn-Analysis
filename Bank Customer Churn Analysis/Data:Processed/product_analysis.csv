@@ -1,0 +1,5 @@
+NumOfProducts,Total_Customers,Churned,Churn_Rate,Complaint_Rate,Avg_Satisfaction,Active_Rate,Avg_Balance
+1,5084,1409,28.000000000000004,28.000000000000004,3.03,50.0,98551.87
+2,4590,349,8.0,8.0,2.99,53.0,51879.15
+3,266,220,83.0,83.0,3.13,42.0,75458.33
+4,60,60,100.0,100.0,2.8,48.0,93733.14
